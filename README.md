@@ -10,7 +10,7 @@ I'm building hands-on experience in Windows Server administration and IT support
 | [Windows Server high availability labs](https://github.com/tajdhillon822/windows-server-high-availability) | DHCP failover, redundant DNS/AD, NIC teaming, RAID 1, and a virtualization case study |
 | [PC hardware testing lab](https://github.com/tajdhillon822/pc-hardware-testing-lab) | Component diagnostics: PSU voltages, BIOS checks, memory tests, burn-in and disk checks |
 | [Kiwi Kloset](https://github.com/tajdhillon822/Kiwi-Kloset) | PHP and MySQL staff app: search, rental history, validated forms, statistics |
-| [Terrain Map Viewer](https://github.com/tajdhillon822/terrain-simulation-) | C# Windows Forms app that parses and validates CSV maps and draws a tile grid |
+| [Terrain Map Viewer](https://github.com/tajdhillon822/terrain-map-viewer)| C# Windows Forms app that parses and validates CSV maps and draws a tile grid |
 
 ## Skills
 
